@@ -1,0 +1,183 @@
+body{
+    font-family:Arial, sans-serif;
+    margin:0;
+    background:#f5f5f5;
+}
+
+
+.container{
+    width:900px;
+    margin:auto;
+}
+
+
+
+/* Header */
+
+header{
+    background:#0000ff;
+    color:white;
+    text-align:center;
+    padding:20px;
+}
+
+
+
+/* Navigation */
+
+nav{
+    background:#d6e8f5;
+    text-align:center;
+    padding:10px;
+}
+
+
+nav a{
+    text-decoration:none;
+    color:black;
+    margin:20px;
+    font-weight:bold;
+}
+
+
+nav a:hover{
+    color:blue;
+}
+
+
+
+
+/* Main Layout */
+
+.main{
+    display:flex;
+    background:#ffd9e6;
+}
+
+
+.sidebar{
+    width:25%;
+    padding:20px;
+    border-right:1px solid white;
+}
+
+
+.content{
+    width:75%;
+    padding:20px;
+}
+
+
+.sidebar a{
+    color:blue;
+    text-decoration:none;
+}
+
+
+.sidebar a:hover{
+    color:red;
+}
+
+
+
+
+/* Profile Image */
+
+.profile-image{
+    display:block;
+    width:180px;
+    height:180px;
+    margin:auto;
+    object-fit:cover;
+    border:3px solid white;
+    border-radius:10px;
+}
+
+
+
+
+/* Portfolio Table */
+
+table{
+    width:100%;
+    border-collapse:collapse;
+}
+
+
+table,
+th,
+td{
+    border:1px solid white;
+}
+
+
+th{
+    background:#d6e8f5;
+    padding:10px;
+}
+
+
+td{
+    padding:10px;
+    text-align:center;
+}
+
+
+
+
+/* Contact */
+
+.contact{
+    background:#ffd9e6;
+    padding:20px;
+    border-top:1px solid white;
+}
+
+
+input[type="text"],
+input[type="email"],
+textarea{
+    width:90%;
+    margin-bottom:10px;
+}
+
+
+input[type="radio"],
+input[type="checkbox"]{
+    width:auto;
+    margin-right:5px;
+}
+
+
+button{
+    padding:8px 15px;
+    cursor:pointer;
+}
+
+
+button:hover{
+    background:#d6e8f5;
+}
+
+
+
+
+/* Trivia Result */
+
+#result{
+    font-weight:bold;
+    color:blue;
+    margin-top:15px;
+}
+
+
+
+
+/* Footer */
+
+footer{
+    background:#0000ff;
+    color:white;
+    text-align:center;
+    padding:15px;
+}
